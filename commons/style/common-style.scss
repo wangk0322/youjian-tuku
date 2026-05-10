@@ -1,0 +1,17 @@
+view,swiper,swiper-item{
+   box-sizing: border-box;
+}
+.pageBg{
+   // width: 100vw;
+   min-height: 80vh;
+   background: 
+   linear-gradient(to bottom, rgba(0,0,0,0), #fff 400rpx),
+   linear-gradient(to right, #beecd8 20%, #F4E2D8);
+}
+.loadingLayout{
+	padding:30rpx 0;
+}
+
+.safe-area-inset-bottom{
+   height: env(safe-area-inset-bottom);
+}
