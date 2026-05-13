@@ -3,7 +3,7 @@
     <view :style="{ height: getStatusBarHeight() + 'px' }"></view>
     <view class="userInfo" v-if="userInfo">
       <view class="avatar">
-        <image src="../../static/images/xxmLogo.png" mode="aspectFill" />
+        <image src="../../static/images/youjian-gallery-icon-text.png" mode="aspectFill" />
       </view>
       <view class="ip">{{userInfo.IP}}</view>
       <view class="address"> 来自于：{{ userInfo.address?.province}}{{ userInfo.address?.city }} </view>

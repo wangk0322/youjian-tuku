@@ -16,7 +16,8 @@
 		
 		
 		<view class="content">		
-			<rich-text :nodes="replaceBrandText(detail.content)"></rich-text>
+			<!-- <rich-text :nodes="replaceBrandText(detail.content)"></rich-text> -->
+			<image src="/static/images/code.jpg" mode="aspectFill" style="width: 258px;height: 258px;"></image>
 		</view>
 		
 		<view class="count">

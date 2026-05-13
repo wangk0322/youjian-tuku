@@ -2,6 +2,10 @@
 
 基于 **uni-app**（**Vue 3**）的壁纸图库类客户端，支持 **微信小程序**、**App（5+）**、**H5** 等多端。数据通过 HTTP 请求对接远程壁纸业务接口，提供推荐、分类浏览、预览、搜索、公告与用户中心等能力。
 
+## 微信小程序码
+
+![有间图库小程序码](static/images/miniprogram-code.png)
+
 ## 技术栈
 
 - [uni-app](https://uniapp.dcloud.net.cn/) + Vue 3
